@@ -29,6 +29,10 @@ No real demo-flow clips or physical-device scan footage were captured. The exact
 
 The earlier Wafa card work referenced `Wafa-Turn-Me-Quarter-Flip.gif`, but the actual file was not present in the repository or local folders searched; no external link was supplied. The storyboard uses actual current app captures and the supplied copy, with calm cuts and a clear 3-to-4 moment. See `reference/motion-reference.md`; no video was copied.
 
+## Continue on Windows
+
+Clone this repository and follow [WINDOWS-SETUP.md](WINDOWS-SETUP.md) to install the project on Windows, restore dependencies, configure a local ElevenLabs key if needed, and render Commercial #06.
+
 ## Initial example sectors
 
 The first content examples are a **café** and a **flower shop**. The brand colors, logo and typography stay the same; change only the venue photography, industry label and example benefit. The existing barber UI capture remains a clearly synthetic product fixture and is not the lead sector example.
