@@ -1,0 +1,77 @@
+{
+  "locale": "tr-TR",
+  "status": "completed_with_delegated_narrator_fallback",
+  "model": "eleven_multilingual_v2",
+  "generatedAt": "2026-12-08",
+  "takesPerRole": 2,
+  "estimatedCreditsSpent": 538,
+  "accountCharactersUsedAfter": 555,
+  "accountCharacterLimit": 10000,
+  "voices": [
+    {
+      "role": "friend",
+      "label": "الصديق الفضولي",
+      "voiceName": "Erdo - Natural & Excited",
+      "voiceId": "KYsh8S7c7ErpEjskLHAc",
+      "flowId": "o2g0xH8zTHivVojmuaEO",
+      "flowUrl": "https://elevenlabs.io/app/flows/o2g0xH8zTHivVojmuaEO",
+      "text": "Ali, yine mi aynı kahveci? Her gün buradasın. Başka kahveci mi yok?",
+      "generationsStarted": 2,
+      "failed": 0
+    },
+    {
+      "role": "abu",
+      "label": "أبو علي",
+      "voiceName": "Ali Ayvaz - Turkish Male, Warm & Confident",
+      "voiceId": "xOytnVsmOr2RlF3JmQkL",
+      "flowId": "etTnLs0EUrBDF6Ongv7r",
+      "flowUrl": "https://elevenlabs.io/app/flows/etTnLs0EUrBDF6Ongv7r",
+      "text": "Var tabii. Ama burada içtiğim her kahve beni ödüle biraz daha yaklaştırıyor.",
+      "generationsStarted": 2,
+      "failed": 0
+    },
+    {
+      "role": "worker",
+      "label": "النادل",
+      "voiceName": "Enes - Warm, Natural, Friendly",
+      "voiceId": "UwU2eZLrCW0ZVgDcbtQz",
+      "flowId": "AzQUGg3Ue8pzQzHAlO1O",
+      "flowUrl": "https://elevenlabs.io/app/flows/AzQUGg3Ue8pzQzHAlO1O",
+      "text": "Buyurun Ali Bey, kahveniz hazır.",
+      "generationsStarted": 2,
+      "failed": 0
+    },
+    {
+      "role": "narrator",
+      "label": "الراوي",
+      "voiceName": "Mert Can - Warm, Deep Turkish Narrator",
+      "voiceId": "7bJM6rmhsoYQMW4xkQLY",
+      "flowId": "BMwizZoF2FCknIfTsqIg",
+      "flowUrl": "https://elevenlabs.io/app/flows/BMwizZoF2FCknIfTsqIg",
+      "text": "Her fincan, sadakate bir adım daha. Wafa, müşterilerinize geri gelmeleri için bir neden sunar.",
+      "generationsStarted": 2,
+      "failed": 0
+    }
+  ],
+  "notes": "The owner approved all four role voices and delegated completion. These are the selected library voice IDs. Each audition flow contains generated samples; flows are linked without temporary authentication query parameters.",
+  "finalVoiceSelection": {
+    "friend": {
+      "voiceName": "Erdo - Natural & Excited",
+      "voiceId": "KYsh8S7c7ErpEjskLHAc"
+    },
+    "abu": {
+      "voiceName": "Ali Ay - Turkish Male, Warm & Confident",
+      "voiceId": "xOytnVsmOr2RlF3JmQkL"
+    },
+    "worker": {
+      "voiceName": "Enes - Warm, Natural, Friendly",
+      "voiceId": "UwU2eZLrCW0ZVgDcbtQz"
+    },
+    "narrator": {
+      "voiceName": "Barıs - Warm Turkish Narrator",
+      "voiceId": "32QWzFeRNc1We22vaf76",
+      "replacedVoiceId": "7bJM6rmhsoYQMW4xkQLY",
+      "reason": "Mert Can ID did not resolve; narrator choice was delegated."
+    }
+  }
+}

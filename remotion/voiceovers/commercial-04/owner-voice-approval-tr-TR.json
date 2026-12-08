@@ -1,0 +1,18 @@
+{
+  "approved": true,
+  "approvedBy": "Owner explicitly approved the four auditioned role voices and delegated completion.",
+  "selectionBasis": "The owner approved all four roles and delegated final selection. Friend, Abu, and worker use the approved audition voices; the narrator uses the available warm Turkish narrator after the auditioned Mert ID did not resolve.",
+  "selectedAt": "2026-12-08",
+  "locale": "tr-TR",
+  "generatedTakeCount": 1,
+  "generatedUtteranceClips": 11,
+  "pendingUtteranceClips": [],
+  "flowId": "3Csa78TPo964wVenCfNy",
+  "voices": {
+    "friend": "KYsh8S7c7ErpEjskLHAc",
+    "abu": "xOytnVsmOr2RlF3JmQkL",
+    "worker": "UwU2eZLrCW0ZVgDcbtQz",
+    "narrator": "32QWzFeRNc1We22vaf76"
+  },
+  "note": "All eleven dialogue clips are generated and saved. The free-plan per-minute limit paused the batch once; it resumed without regenerating completed lines. The Mert Can narrator ID did not resolve, so the delegated replacement Barıs voice was used for the final line. No other role changed."
+}

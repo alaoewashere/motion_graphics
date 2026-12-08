@@ -1,0 +1,14 @@
+{
+  "style": "dark",
+  "alternate": true,
+  "handle": "@taqqa_studio",
+  "scenes": [
+    {"kind": "bigword", "text": "توقّف!", "sub": "قبل ما تنشر فيديوك", "sec": 3.0},
+    {"kind": "text", "text": "تبي فيديوك يوصل لأكثر ناس؟", "highlight": "يوصل", "anim": "zoom", "sec": 3.2},
+    {"kind": "ladder", "items": ["الهوك", "الإيقاع", "الوعد", "السر"], "sec": 6.2},
+    {"kind": "checks", "title": "قبل النشر راجع", "items": ["أول ثانيتين", "الكابشن", "النهاية"], "sec": 5.2},
+    {"kind": "count", "value": 3, "label": "ثواني تحدد كل شي", "sec": 3.6},
+    {"kind": "compare", "before": "هوك متأخر وممل", "after": "هوك من أول ثانية", "sec": 4.4},
+    {"kind": "text", "text": "اكتب «طقّة» في التعليقات", "highlight": "«طقّة»", "anim": "slide", "sec": 3.4}
+  ]
+}

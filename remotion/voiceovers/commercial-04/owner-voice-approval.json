@@ -1,0 +1,17 @@
+{
+  "approved": true,
+  "approvedBy": "Owner delegated voice selection to the assistant",
+  "selectionBasis": "The owner-provided voice IDs and role descriptions",
+  "selectedAt": "2026-12-07",
+  "locale": "ar-IQ",
+  "generatedTakeCount": 1,
+  "generatedUtteranceClips": 11,
+  "flowId": "zEOmApb4aeANlb6T8NCq",
+  "voices": {
+    "curiousFriend": "27t8HdkwF7812XrcB2Ua",
+    "abuAli": "rSKNB0yPWfh7lgq3ExGr",
+    "cafeWorker": "EHjxqqpt8CoDmTRHAP7P",
+    "narrator": "7N1xLmvR6jQolMXWRhvT"
+  },
+  "note": "The owner delegated voice-profile selection. One Arabic take per utterance was generated and mixed into the Arabic commercial. No claim is made that the generated audio was perceptually reviewed by the assistant."
+}

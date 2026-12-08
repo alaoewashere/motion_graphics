@@ -1,0 +1,813 @@
+{
+  "locale": "tr-TR",
+  "flowId": "3Csa78TPo964wVenCfNy",
+  "model": "eleven_multilingual_v2",
+  "status": "complete",
+  "generatedUtterances": 11,
+  "pendingUtterances": [],
+  "accountCharactersUsedAfter": 1921,
+  "accountCharacterLimit": 10000,
+  "turns": [
+    {
+      "index": 1,
+      "role": "friend",
+      "prompt": "Ali, yine mi aynı kahveci? Her gün buradasın. Başka kahveci mi yok?",
+      "file": "01-friend-opening.mp3",
+      "generation_id": "Qc418KIYNFkvJWWkCcm1",
+      "voice": "Erdo - Natural & Excited",
+      "voice_id": "KYsh8S7c7ErpEjskLHAc",
+      "duration_secs": 4.04,
+      "words": [
+        {
+          "text": "Ali,",
+          "type": "word",
+          "start": 0,
+          "end": 0.372
+        },
+        {
+          "text": "yine",
+          "type": "word",
+          "start": 0.395,
+          "end": 0.615
+        },
+        {
+          "text": "mi",
+          "type": "word",
+          "start": 0.673,
+          "end": 0.743
+        },
+        {
+          "text": "aynı",
+          "type": "word",
+          "start": 0.778,
+          "end": 0.952
+        },
+        {
+          "text": "kahveci?",
+          "type": "word",
+          "start": 0.998,
+          "end": 1.567
+        },
+        {
+          "text": "Her",
+          "type": "word",
+          "start": 1.602,
+          "end": 1.753
+        },
+        {
+          "text": "gün",
+          "type": "word",
+          "start": 1.823,
+          "end": 1.939
+        },
+        {
+          "text": "buradasın.",
+          "type": "word",
+          "start": 1.985,
+          "end": 2.519
+        },
+        {
+          "text": "Başka",
+          "type": "word",
+          "start": 2.728,
+          "end": 3.042
+        },
+        {
+          "text": "kahveci",
+          "type": "word",
+          "start": 3.088,
+          "end": 3.471
+        },
+        {
+          "text": "mi",
+          "type": "word",
+          "start": 3.518,
+          "end": 3.587
+        },
+        {
+          "text": "yok?",
+          "type": "word",
+          "start": 3.622,
+          "end": 4.04
+        }
+      ],
+      "bytes": 82788
+    },
+    {
+      "index": 2,
+      "role": "abu",
+      "prompt": "Var tabii. Ama burada içtiğim her kahve beni ödüle biraz daha yaklaştırıyor.",
+      "file": "02-abu-reason.mp3",
+      "generation_id": "EeTF7pkMzJ46HRtIM2Lf",
+      "voice": "Ali Ay - Turkish Male, Warm & Confident",
+      "voice_id": "xOytnVsmOr2RlF3JmQkL",
+      "duration_secs": 6.22,
+      "words": [
+        {
+          "text": "Var",
+          "type": "word",
+          "start": 0,
+          "end": 0.232
+        },
+        {
+          "text": "tabii.",
+          "type": "word",
+          "start": 0.302,
+          "end": 0.743
+        },
+        {
+          "text": "Ama",
+          "type": "word",
+          "start": 1.347,
+          "end": 1.602
+        },
+        {
+          "text": "burada",
+          "type": "word",
+          "start": 1.649,
+          "end": 2.032
+        },
+        {
+          "text": "içtiğim",
+          "type": "word",
+          "start": 2.101,
+          "end": 2.508
+        },
+        {
+          "text": "her",
+          "type": "word",
+          "start": 2.577,
+          "end": 2.705
+        },
+        {
+          "text": "kahve",
+          "type": "word",
+          "start": 2.786,
+          "end": 3.251
+        },
+        {
+          "text": "beni",
+          "type": "word",
+          "start": 3.576,
+          "end": 4.017
+        },
+        {
+          "text": "ödüle",
+          "type": "word",
+          "start": 4.098,
+          "end": 4.435
+        },
+        {
+          "text": "biraz",
+          "type": "word",
+          "start": 4.516,
+          "end": 4.865
+        },
+        {
+          "text": "daha",
+          "type": "word",
+          "start": 4.923,
+          "end": 5.108
+        },
+        {
+          "text": "yaklaştırıyor.",
+          "type": "word",
+          "start": 5.155,
+          "end": 6.223
+        }
+      ],
+      "bytes": 117897
+    },
+    {
+      "index": 3,
+      "role": "friend",
+      "prompt": "Nasıl yani? Kahve alıyorsun, sana para mı veriyorlar?",
+      "file": "03-friend-reaction.mp3",
+      "generation_id": "Wp5UbHH389UnoQIBbbiy",
+      "voice": "Erdo - Natural & Excited",
+      "voice_id": "KYsh8S7c7ErpEjskLHAc",
+      "duration_secs": 2.97,
+      "words": [
+        {
+          "text": "Nasıl",
+          "type": "word",
+          "start": 0,
+          "end": 0.348
+        },
+        {
+          "text": "yani?",
+          "type": "word",
+          "start": 0.383,
+          "end": 0.708
+        },
+        {
+          "text": "Kahve",
+          "type": "word",
+          "start": 0.778,
+          "end": 1.115
+        },
+        {
+          "text": "alıyorsun,",
+          "type": "word",
+          "start": 1.149,
+          "end": 1.625
+        },
+        {
+          "text": "sana",
+          "type": "word",
+          "start": 1.66,
+          "end": 1.858
+        },
+        {
+          "text": "para",
+          "type": "word",
+          "start": 1.904,
+          "end": 2.078
+        },
+        {
+          "text": "mı",
+          "type": "word",
+          "start": 2.113,
+          "end": 2.194
+        },
+        {
+          "text": "veriyorlar?",
+          "type": "word",
+          "start": 2.241,
+          "end": 2.972
+        }
+      ],
+      "bytes": 65652
+    },
+    {
+      "index": 4,
+      "role": "abu",
+      "prompt": "Yok be, telefonuma bak. Kafenin sadakat kartı burada. Her kahvede bir damga alıyorum. Damgalar tamamlanınca ödülüm hazır oluyor.",
+      "file": "04-abu-card.mp3",
+      "generation_id": "AzzPsYsHOiZTztPO5TPg",
+      "voice": "Ali Ay - Turkish Male, Warm & Confident",
+      "voice_id": "xOytnVsmOr2RlF3JmQkL",
+      "duration_secs": 10.63,
+      "words": [
+        {
+          "text": "Yok",
+          "type": "word",
+          "start": 0,
+          "end": 0.267
+        },
+        {
+          "text": "be,",
+          "type": "word",
+          "start": 0.337,
+          "end": 0.755
+        },
+        {
+          "text": "telefonuma",
+          "type": "word",
+          "start": 1.08,
+          "end": 1.625
+        },
+        {
+          "text": "bak.",
+          "type": "word",
+          "start": 1.672,
+          "end": 2.067
+        },
+        {
+          "text": "Kafenin",
+          "type": "word",
+          "start": 2.577,
+          "end": 3.042
+        },
+        {
+          "text": "sadakat",
+          "type": "word",
+          "start": 3.088,
+          "end": 3.622
+        },
+        {
+          "text": "kartı",
+          "type": "word",
+          "start": 3.68,
+          "end": 3.959
+        },
+        {
+          "text": "burada.",
+          "type": "word",
+          "start": 3.994,
+          "end": 4.493
+        },
+        {
+          "text": "Her",
+          "type": "word",
+          "start": 5.19,
+          "end": 5.41
+        },
+        {
+          "text": "kahvede",
+          "type": "word",
+          "start": 5.48,
+          "end": 5.851
+        },
+        {
+          "text": "bir",
+          "type": "word",
+          "start": 5.898,
+          "end": 6.026
+        },
+        {
+          "text": "damga",
+          "type": "word",
+          "start": 6.072,
+          "end": 6.374
+        },
+        {
+          "text": "alıyorum.",
+          "type": "word",
+          "start": 6.397,
+          "end": 6.978
+        },
+        {
+          "text": "Damgalar",
+          "type": "word",
+          "start": 7.581,
+          "end": 8.127
+        },
+        {
+          "text": "tamamlanınca",
+          "type": "word",
+          "start": 8.185,
+          "end": 9.021
+        },
+        {
+          "text": "ödülüm",
+          "type": "word",
+          "start": 9.3,
+          "end": 9.694
+        },
+        {
+          "text": "hazır",
+          "type": "word",
+          "start": 9.741,
+          "end": 9.985
+        },
+        {
+          "text": "oluyor.",
+          "type": "word",
+          "start": 10.031,
+          "end": 10.635
+        }
+      ],
+      "bytes": 188532
+    },
+    {
+      "index": 5,
+      "role": "friend",
+      "prompt": "Yani uygulama indirip hesap mı açmam gerekiyor?",
+      "file": "05-friend-app-question.mp3",
+      "generation_id": "KT807jceEQW7jottlXfK",
+      "voice": "Erdo - Natural & Excited",
+      "voice_id": "KYsh8S7c7ErpEjskLHAc",
+      "duration_secs": 2.6,
+      "words": [
+        {
+          "text": "Yani",
+          "type": "word",
+          "start": 0,
+          "end": 0.337
+        },
+        {
+          "text": "uygulama",
+          "type": "word",
+          "start": 0.395,
+          "end": 0.813
+        },
+        {
+          "text": "indirip",
+          "type": "word",
+          "start": 0.848,
+          "end": 1.138
+        },
+        {
+          "text": "hesap",
+          "type": "word",
+          "start": 1.196,
+          "end": 1.44
+        },
+        {
+          "text": "mı",
+          "type": "word",
+          "start": 1.498,
+          "end": 1.544
+        },
+        {
+          "text": "açmam",
+          "type": "word",
+          "start": 1.591,
+          "end": 1.881
+        },
+        {
+          "text": "gerekiyor?",
+          "type": "word",
+          "start": 1.939,
+          "end": 2.601
+        }
+      ],
+      "bytes": 59800
+    },
+    {
+      "index": 6,
+      "role": "abu",
+      "prompt": "Yok, uygulama indirmen gerekmiyor. Kafenin QR kodunu okut, adını yaz, kartı telefonuna ekle. Bak, bir damgam kaldı.",
+      "file": "06-abu-join-flow.mp3",
+      "generation_id": "8S3RaJNNuoBNjtxdUmtM",
+      "voice": "Ali Ay - Turkish Male, Warm & Confident",
+      "voice_id": "xOytnVsmOr2RlF3JmQkL",
+      "duration_secs": 10.17,
+      "words": [
+        {
+          "text": "Yok,",
+          "type": "word",
+          "start": 0,
+          "end": 0.499
+        },
+        {
+          "text": "uygulama",
+          "type": "word",
+          "start": 0.673,
+          "end": 1.161
+        },
+        {
+          "text": "indirmen",
+          "type": "word",
+          "start": 1.231,
+          "end": 1.649
+        },
+        {
+          "text": "gerekmiyor.",
+          "type": "word",
+          "start": 1.707,
+          "end": 2.461
+        },
+        {
+          "text": "Kafenin",
+          "type": "word",
+          "start": 2.844,
+          "end": 3.425
+        },
+        {
+          "text": "QR",
+          "type": "word",
+          "start": 3.75,
+          "end": 4.191
+        },
+        {
+          "text": "kodunu",
+          "type": "word",
+          "start": 4.319,
+          "end": 4.644
+        },
+        {
+          "text": "okut,",
+          "type": "word",
+          "start": 4.667,
+          "end": 5.132
+        },
+        {
+          "text": "adını",
+          "type": "word",
+          "start": 5.283,
+          "end": 5.619
+        },
+        {
+          "text": "yaz,",
+          "type": "word",
+          "start": 5.666,
+          "end": 6.072
+        },
+        {
+          "text": "kartı",
+          "type": "word",
+          "start": 6.223,
+          "end": 6.606
+        },
+        {
+          "text": "telefonuna",
+          "type": "word",
+          "start": 6.664,
+          "end": 7.21
+        },
+        {
+          "text": "ekle.",
+          "type": "word",
+          "start": 7.256,
+          "end": 7.755
+        },
+        {
+          "text": "Bak,",
+          "type": "word",
+          "start": 8.139,
+          "end": 8.626
+        },
+        {
+          "text": "bir",
+          "type": "word",
+          "start": 8.951,
+          "end": 9.137
+        },
+        {
+          "text": "damgam",
+          "type": "word",
+          "start": 9.195,
+          "end": 9.543
+        },
+        {
+          "text": "kaldı.",
+          "type": "word",
+          "start": 9.601,
+          "end": 10.17
+        }
+      ],
+      "bytes": 181009
+    },
+    {
+      "index": 7,
+      "role": "worker",
+      "prompt": "Buyurun Ali Bey, kahveniz hazır.",
+      "file": "07-cafe-worker.mp3",
+      "generation_id": "J2y0n0KbAFePpLN0okSW",
+      "voice": "Enes - Warm, Natural, Friendly",
+      "voice_id": "UwU2eZLrCW0ZVgDcbtQz",
+      "duration_secs": 2.41,
+      "words": [
+        {
+          "text": "Buyurun",
+          "type": "word",
+          "start": 0,
+          "end": 0.395
+        },
+        {
+          "text": "Ali",
+          "type": "word",
+          "start": 0.453,
+          "end": 0.569
+        },
+        {
+          "text": "Bey,",
+          "type": "word",
+          "start": 0.615,
+          "end": 0.964
+        },
+        {
+          "text": "kahveniz",
+          "type": "word",
+          "start": 1.242,
+          "end": 1.788
+        },
+        {
+          "text": "hazır.",
+          "type": "word",
+          "start": 1.858,
+          "end": 2.415
+        }
+      ],
+      "bytes": 56875
+    },
+    {
+      "index": 8,
+      "role": "abu",
+      "prompt": "İşte! Ödülüm de hazır.",
+      "file": "08-abu-reward-ready.mp3",
+      "generation_id": "50HOjezhLMnTepBdmt4u",
+      "history_item_id": "IGCHP0qQrJnqN83vDK2P",
+      "voice": "Ali Ay - Turkish Male, Warm & Confident",
+      "voice_id": "xOytnVsmOr2RlF3JmQkL",
+      "duration_secs": 2.0,
+      "words": [
+        {
+          "text": "İşte!",
+          "type": "word",
+          "start": 0.0,
+          "end": 0.488
+        },
+        {
+          "text": "Ödülüm",
+          "type": "word",
+          "start": 0.813,
+          "end": 1.184
+        },
+        {
+          "text": "de",
+          "type": "word",
+          "start": 1.231,
+          "end": 1.289
+        },
+        {
+          "text": "hazır.",
+          "type": "word",
+          "start": 1.347,
+          "end": 1.997
+        }
+      ],
+      "bytes": 49954
+    },
+    {
+      "index": 9,
+      "role": "friend",
+      "prompt": "Bizim kahvecinin neden böyle bir şeyi yok peki?",
+      "file": "09-friend-final-question.mp3",
+      "generation_id": "h7GxhN53cqEklEmsPWVO",
+      "history_item_id": "oLNtPgZdnLJLDN7o0YnU",
+      "voice": "Erdo - Natural & Excited",
+      "voice_id": "KYsh8S7c7ErpEjskLHAc",
+      "duration_secs": 2.46,
+      "words": [
+        {
+          "text": "Bizim",
+          "type": "word",
+          "start": 0.0,
+          "end": 0.279
+        },
+        {
+          "text": "kahvecinin",
+          "type": "word",
+          "start": 0.337,
+          "end": 0.848
+        },
+        {
+          "text": "neden",
+          "type": "word",
+          "start": 0.882,
+          "end": 1.126
+        },
+        {
+          "text": "böyle",
+          "type": "word",
+          "start": 1.173,
+          "end": 1.37
+        },
+        {
+          "text": "bir",
+          "type": "word",
+          "start": 1.416,
+          "end": 1.498
+        },
+        {
+          "text": "şeyi",
+          "type": "word",
+          "start": 1.521,
+          "end": 1.66
+        },
+        {
+          "text": "yok",
+          "type": "word",
+          "start": 1.695,
+          "end": 1.858
+        },
+        {
+          "text": "peki?",
+          "type": "word",
+          "start": 1.916,
+          "end": 2.461
+        }
+      ],
+      "bytes": 57478
+    },
+    {
+      "index": 10,
+      "role": "abu",
+      "prompt": "Ona Wafa’yı anlat.",
+      "file": "10-abu-wafa-punchline.mp3",
+      "generation_id": "I9oNjcKE0llfegFRsR5u",
+      "history_item_id": "xjXHO3fnGSmdeNCpmXrQ",
+      "voice": "Ali Ay - Turkish Male, Warm & Confident",
+      "voice_id": "xOytnVsmOr2RlF3JmQkL",
+      "duration_secs": 1.3,
+      "words": [
+        {
+          "text": "Ona",
+          "type": "word",
+          "start": 0.0,
+          "end": 0.221
+        },
+        {
+          "text": "Wafa’yı",
+          "type": "word",
+          "start": 0.255,
+          "end": 0.58
+        },
+        {
+          "text": "anlat.",
+          "type": "word",
+          "start": 0.639,
+          "end": 1.3
+        }
+      ],
+      "bytes": 38669
+    },
+    {
+      "index": 11,
+      "role": "narrator",
+      "prompt": "Her fincan, sadakate bir adım daha. Wafa, müşterilerinize geri gelmeleri için bir neden sunar.",
+      "file": "11-narrator-close.mp3",
+      "generation_id": "mOrGT90lZioRzlBATzCY",
+      "history_item_id": "6hP1U4GnlCaqjeE02XkH",
+      "voice": "Barıs - Warm Turkish Narrator",
+      "voice_id": "32QWzFeRNc1We22vaf76",
+      "duration_secs": 5.8,
+      "words": [
+        {
+          "text": "Her",
+          "type": "word",
+          "start": 0.0,
+          "end": 0.232
+        },
+        {
+          "text": "fincan,",
+          "type": "word",
+          "start": 0.302,
+          "end": 0.755
+        },
+        {
+          "text": "sadakate",
+          "type": "word",
+          "start": 0.906,
+          "end": 1.405
+        },
+        {
+          "text": "bir",
+          "type": "word",
+          "start": 1.451,
+          "end": 1.591
+        },
+        {
+          "text": "adım",
+          "type": "word",
+          "start": 1.625,
+          "end": 1.8
+        },
+        {
+          "text": "daha.",
+          "type": "word",
+          "start": 1.846,
+          "end": 2.171
+        },
+        {
+          "text": "Wafa,",
+          "type": "word",
+          "start": 2.496,
+          "end": 3.007
+        },
+        {
+          "text": "müşterilerinize",
+          "type": "word",
+          "start": 3.158,
+          "end": 3.843
+        },
+        {
+          "text": "geri",
+          "type": "word",
+          "start": 3.878,
+          "end": 4.04
+        },
+        {
+          "text": "gelmeleri",
+          "type": "word",
+          "start": 4.075,
+          "end": 4.516
+        },
+        {
+          "text": "için",
+          "type": "word",
+          "start": 4.54,
+          "end": 4.725
+        },
+        {
+          "text": "bir",
+          "type": "word",
+          "start": 4.783,
+          "end": 4.911
+        },
+        {
+          "text": "neden",
+          "type": "word",
+          "start": 4.946,
+          "end": 5.201
+        },
+        {
+          "text": "sunar.",
+          "type": "word",
+          "start": 5.259,
+          "end": 5.805
+        }
+      ],
+      "bytes": 110976
+    }
+  ],
+  "selectedTakeRule": "Shortest of the two approved-flow takes for each final utterance.",
+  "narratorVoiceFallback": {
+    "from": "7bJM6rmhsoYQMW4xkQLY",
+    "to": "32QWzFeRNc1We22vaf76",
+    "reason": "Mert Can voice ID did not resolve during final line generation; delegated choice used Barıs, whose line generated successfully."
+  }
+}

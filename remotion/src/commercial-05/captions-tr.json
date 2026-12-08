@@ -1,0 +1,163 @@
+[
+  {
+    "text": "Şu müşteriye bak...",
+    "startMs": 0,
+    "endMs": 1400,
+    "timestampMs": 700,
+    "confidence": null
+  },
+  {
+    "text": "Tam yanındaki işletmeye girecekti.",
+    "startMs": 1435,
+    "endMs": 3330,
+    "timestampMs": 2383,
+    "confidence": null
+  },
+  {
+    "text": "Ama telefonunun dijital cüzdanındaki",
+    "startMs": 3395,
+    "endMs": 5560,
+    "timestampMs": 4478,
+    "confidence": null
+  },
+  {
+    "text": "sadakat kartını hatırladı.",
+    "startMs": 5595,
+    "endMs": 7120,
+    "timestampMs": 6358,
+    "confidence": null
+  },
+  {
+    "text": "Ödülüne sadece iki damga kalmıştı.",
+    "startMs": 7155,
+    "endMs": 9600,
+    "timestampMs": 8378,
+    "confidence": null
+  },
+  {
+    "text": "Yönünü değiştirdi...",
+    "startMs": 9635,
+    "endMs": 11120,
+    "timestampMs": 10378,
+    "confidence": null
+  },
+  {
+    "text": "ve sana geri döndü.",
+    "startMs": 11155,
+    "endMs": 12640,
+    "timestampMs": 11898,
+    "confidence": null
+  },
+  {
+    "text": "Neden?",
+    "startMs": 12675,
+    "endMs": 13280,
+    "timestampMs": 12978,
+    "confidence": null
+  },
+  {
+    "text": "Çünkü ona geri dönmesi için bir sebep verdin.",
+    "startMs": 13315,
+    "endMs": 16040,
+    "timestampMs": 14678,
+    "confidence": null
+  },
+  {
+    "text": "Tek yapması gereken, işletmendeki QR kodu okutmak.",
+    "startMs": 16075,
+    "endMs": 19250,
+    "timestampMs": 17663,
+    "confidence": null
+  },
+  {
+    "text": "Uygulama indirmeden sadakat kartını",
+    "startMs": 19315,
+    "endMs": 21360,
+    "timestampMs": 20338,
+    "confidence": null
+  },
+  {
+    "text": "telefonuna ekleyebiliyor.",
+    "startMs": 21395,
+    "endMs": 22770,
+    "timestampMs": 22083,
+    "confidence": null
+  },
+  {
+    "text": "Her ziyarette bir damga,",
+    "startMs": 22835,
+    "endMs": 24560,
+    "timestampMs": 23698,
+    "confidence": null
+  },
+  {
+    "text": "her damgayla ödülüne bir adım daha.",
+    "startMs": 24595,
+    "endMs": 26960,
+    "timestampMs": 25778,
+    "confidence": null
+  },
+  {
+    "text": "Bir hafta, iki hafta,",
+    "startMs": 26995,
+    "endMs": 28760,
+    "timestampMs": 27878,
+    "confidence": null
+  },
+  {
+    "text": "hatta bir ay boyunca gelmese bile...",
+    "startMs": 28795,
+    "endMs": 30840,
+    "timestampMs": 29818,
+    "confidence": null
+  },
+  {
+    "text": "Kartı silmediyse ve süresi dolmadıysa,",
+    "startMs": 30875,
+    "endMs": 33493,
+    "timestampMs": 32184,
+    "confidence": null
+  },
+  {
+    "text": "dijital cüzdanında kalır.",
+    "startMs": 33528,
+    "endMs": 35040,
+    "timestampMs": 34284,
+    "confidence": null
+  },
+  {
+    "text": "İlk ziyaret tesadüf olabilir.",
+    "startMs": 35075,
+    "endMs": 36880,
+    "timestampMs": 35978,
+    "confidence": null
+  },
+  {
+    "text": "Ama bir sonraki ziyaret bilinçli bir",
+    "startMs": 36915,
+    "endMs": 38800,
+    "timestampMs": 37858,
+    "confidence": null
+  },
+  {
+    "text": "tercih olsun.",
+    "startMs": 38835,
+    "endMs": 39920,
+    "timestampMs": 39378,
+    "confidence": null
+  },
+  {
+    "text": "Wafa. Müşterilerine geri dönmeleri",
+    "startMs": 39955,
+    "endMs": 42160,
+    "timestampMs": 41058,
+    "confidence": null
+  },
+  {
+    "text": "için bir neden ver.",
+    "startMs": 42195,
+    "endMs": 43650,
+    "timestampMs": 42923,
+    "confidence": null
+  }
+]

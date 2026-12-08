@@ -1,0 +1,21 @@
+{
+  "model": "eleven_v4",
+  "outputFormat": "mp3_44100_128",
+  "voiceIdsByLocale": {
+    "ar-IQ": {
+      "voiceId": "7N1xLmvR6jQolMXWRhvT",
+      "name": "Arafat Almnshid - Social media",
+      "languageCode": "ar",
+      "approval": "Previously approved Wafa Arabic narrator; verified available in the current ElevenLabs shared voice library."
+    },
+    "tr-TR": {
+      "voiceId": "32QWzFeRNc1We22vaf76",
+      "name": "Barıs - Warm Turkish Narrator",
+      "languageCode": "tr",
+      "approval": "Previously approved Wafa Turkish narrator; verified in the current ElevenLabs account.",
+      "mixGainDb": 2.9,
+      "mixAsset": "public/commercial-05/tr/voiceover-mix.mp3",
+      "sourceAssetPreserved": "public/commercial-05/tr/voiceover.mp3"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "locale": "ar-IQ",
+  "model": "eleven_v4",
+  "flowId": "zEOmApb4aeANlb6T8NCq",
+  "takesPerUtterance": 1,
+  "render": "output/video/wafa-commercial-04-coffee-ar.mp4",
+  "lines": [
+    {"speaker":"curiousFriend","voiceId":"27t8HdkwF7812XrcB2Ua","text":"ولك أبو علي، كل يوم أشوفك تشرب قهوة بنفس المكان، ولك ماكو غير هالقهوة بالمنطقة؟","from":0,"duration":6.08,"playbackRate":1.18,"asset":"public/audio/commercial-04/ar/01-friend-opening.mp3","generationId":"vh2BQMRT8lNlkkcVs7l7"},
+    {"speaker":"abuAli","voiceId":"rSKNB0yPWfh7lgq3ExGr","text":"أكو هواية، بس هاي القهوة كل ما أشرب بيها، تقربني من المكافأة!","from":5.2,"duration":4.88,"playbackRate":1,"asset":"public/audio/commercial-04/ar/02-abu-reward.mp3","generationId":"SPfBzV4jSEwktgipHuHq"},
+    {"speaker":"curiousFriend","voiceId":"27t8HdkwF7812XrcB2Ua","text":"شلون يعني؟ تشتري قهوة وينطوك فلوس لو شنو؟","from":10.4,"duration":3.68,"playbackRate":1,"asset":"public/audio/commercial-04/ar/03-friend-reaction.mp3","generationId":"qNkMSEK3tFAtvIj1oq0K"},
+    {"speaker":"abuAli","voiceId":"rSKNB0yPWfh7lgq3ExGr","text":"لا حبيبي، شوف تلفوني. هذا كرت الولاء مال القهوة، موجود بتلفوني. كل ما أشتري قهوة، ينطيني ختم. ومن أكمل الأختام، تصير المكافأة جاهزة.","from":14.7,"duration":10.16,"playbackRate":1.18,"asset":"public/audio/commercial-04/ar/04-abu-explains-card.mp3","generationId":"O46mp3JkmrjgEco6VpPI"},
+    {"speaker":"curiousFriend","voiceId":"27t8HdkwF7812XrcB2Ua","text":"يعني لازم أنزّل تطبيق وأسوي حساب؟","from":23.4,"duration":2.72,"playbackRate":1,"asset":"public/audio/commercial-04/ar/05-friend-app-question.mp3","generationId":"y4APbvjH3kSvDPp5yEMC"},
+    {"speaker":"abuAli","voiceId":"rSKNB0yPWfh7lgq3ExGr","text":"لا حبيبي، ما تحتاج تطبيق. تمسح QR مال المقهى، تكتب اسمك، وتضيف الكرت لتلفونك. شوف، باقيلي ختم واحد.","from":26.7,"duration":8.16,"playbackRate":1.07,"asset":"public/audio/commercial-04/ar/06-abu-join-flow.mp3","generationId":"A8DnR2ijsLG8svQ6ez9V"},
+    {"speaker":"cafeWorker","voiceId":"EHjxqqpt8CoDmTRHAP7P","text":"تفضل أبو علي، قهوتك جاهزة.","from":34.4,"duration":2.32,"playbackRate":1,"asset":"public/audio/commercial-04/ar/07-cafe-worker.mp3","generationId":"7H72HTzTRW8kU1Q28Ed6"},
+    {"speaker":"abuAli","voiceId":"rSKNB0yPWfh7lgq3ExGr","text":"ها! هسه مكافأتي صارت جاهزة.","from":37.45,"duration":3.52,"playbackRate":1,"asset":"public/audio/commercial-04/ar/08-abu-reward-ready.mp3","generationId":"4VAjY4IvloaZdQ6RO6Pq"},
+    {"speaker":"curiousFriend","voiceId":"27t8HdkwF7812XrcB2Ua","text":"زين ليش صاحب قهوتنا ما عنده هيچ شي؟","from":41.2,"duration":2.8,"playbackRate":1,"asset":"public/audio/commercial-04/ar/09-friend-final-question.mp3","generationId":"ImKVDJ6AQTVg3a7tdXii"},
+    {"speaker":"abuAli","voiceId":"rSKNB0yPWfh7lgq3ExGr","text":"خليه يتعرّف على وفا.","from":44.25,"duration":1.84,"playbackRate":1,"asset":"public/audio/commercial-04/ar/10-abu-wafa-punchline.mp3","generationId":"zCkndWsXerik85TXPrd5"},
+    {"speaker":"narrator","voiceId":"7N1xLmvR6jQolMXWRhvT","text":"كل فنجان، خطوة أقرب للولاء. وفا، خلي زبونك يرجعلك.","from":46.35,"duration":5.68,"playbackRate":1,"asset":"public/audio/commercial-04/ar/11-narrator-close.mp3","generationId":"hOVSKuhcv9pJFCzgDhqk"}
+  ]
+}

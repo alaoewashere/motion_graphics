@@ -1,0 +1,39 @@
+{
+  "locale": "en-US",
+  "direction": "ltr",
+  "voiceover": "audio/en/voiceover.mp3",
+  "voiceoverText": "Two barbershops. Same street. Same haircut. Same price.\n\nAt the first, a customer gets a cut, pays, and leaves.\n\nAt the second, he scans the QR by the mirror and saves the loyalty card in his phone wallet. Five cuts; the sixth is free.\n\nTwo weeks later, he’s tried both. His hair has grown out. He’s back on the same street.\n\nThe first door is open, but nothing calls him back. As he nears the second, his phone lights up.\n\nNearby? Your chair is waiting.\n\nHe walks in.\n\nSix months later, the first waits for chance visits. The second sees customers return, haircut after haircut.\n\nWait. What does that message cost?\n\nNothing. The card appears when he gets close. The owner wrote the message once.\n\nNow ask yourself: which shop is yours? Wafa. Be the second shop.",
+  "captions": [
+    "Two barbershops, side by side",
+    "Same street. Same haircut. Same price.",
+    "At the first, a customer gets a cut, pays, and leaves.",
+    "At the second, he scans the QR by the mirror",
+    "Then adds the loyalty card to his phone wallet.",
+    "Five haircuts, and the sixth is free.",
+    "Two weeks later, he’s tried both shops and walks the same street.",
+    "The first door is open, but nothing brings him back.",
+    "As he nears the second, his phone lights up.",
+    "Been by lately? Your chair is waiting.",
+    "And he walks into the second shop.",
+    "Six months later, the first still waits for chance visits.",
+    "The second sees customers return, haircut after haircut.",
+    "Wait a minute. What does the second shop pay for that message?",
+    "Not a penny. The shop’s card appears on his phone as he gets close.",
+    "He wrote the message once.",
+    "Now ask yourself: which shop is yours?",
+    "Wafa. Be the second shop."
+  ],
+  "labels": {
+    "shopOne": "SHOP ONE",
+    "shopTwo": "WAFA CARD",
+    "example": "ILLUSTRATIVE EXAMPLE",
+    "join": "Barbershop loyalty program",
+    "wallet": "Digital loyalty card",
+    "stamps": "Five cuts, sixth one free",
+    "suggestion": "Optional Wallet suggestion · iOS controls when it appears",
+    "noSms": "Wallet suggestion · no separate SMS",
+    "oneTime": "Write the message once",
+    "sixMonths": "Six months later",
+    "cta": "Message @getwafa on Instagram"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "locale": "tr-TR",
+  "durationSeconds": 43.68,
+  "timingSource": "ElevenLabs character alignment",
+  "sceneMarkers": {
+    "daily-route": {
+      "fromSeconds": 0,
+      "toSeconds": 4.84
+    },
+    "missed-passes": {
+      "fromSeconds": 5.04,
+      "toSeconds": 15.04
+    },
+    "first-wash-and-join": {
+      "fromSeconds": 15.2,
+      "toSeconds": 25.2
+    },
+    "digital-card": {
+      "fromSeconds": 25.36,
+      "toSeconds": 29.6
+    },
+    "return-journey": {
+      "fromSeconds": 29.627,
+      "toSeconds": 34.36
+    },
+    "owner-question": {
+      "fromSeconds": 34.56,
+      "toSeconds": 39.76
+    },
+    "wafa-signature": {
+      "fromSeconds": 40,
+      "toSeconds": 43.68
+    }
+  }
+}

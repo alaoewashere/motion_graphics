@@ -1,0 +1,57 @@
+{
+  "service": "WafaCreativeStudioElevenLabs",
+  "account": "api-key",
+  "model": "eleven_v4",
+  "languageCodes": {
+    "ar-IQ": "ar",
+    "tr-TR": "tr",
+    "en-US": "en"
+  },
+  "characters": {
+    "abuAli": {
+      "voiceId": "rSKNB0yPWfh7lgq3ExGr",
+      "speaker": "abu",
+      "description": "Deep, calm, confident, relaxed, naturally humorous"
+    },
+    "curiousFriend": {
+      "voiceId": "27t8HdkwF7812XrcB2Ua",
+      "speaker": "friend",
+      "description": "Expressive, curious, friendly, lightly comedic"
+    },
+    "cafeWorker": {
+      "voiceId": "EHjxqqpt8CoDmTRHAP7P",
+      "speaker": "worker",
+      "description": "Warm, welcoming, efficient"
+    },
+    "narrator": {
+      "voiceId": "7N1xLmvR6jQolMXWRhvT",
+      "speaker": "narrator",
+      "description": "Warm, premium, confident"
+    }
+  },
+  "voiceIdsByLocale": {
+    "ar-IQ": {
+      "friend": "27t8HdkwF7812XrcB2Ua",
+      "abu": "rSKNB0yPWfh7lgq3ExGr",
+      "worker": "EHjxqqpt8CoDmTRHAP7P",
+      "narrator": "7N1xLmvR6jQolMXWRhvT"
+    },
+    "tr-TR": {
+      "friend": "KYsh8S7c7ErpEjskLHAc",
+      "abu": "xOytnVsmOr2RlF3JmQkL",
+      "worker": "UwU2eZLrCW0ZVgDcbtQz",
+      "narrator": "32QWzFeRNc1We22vaf76"
+    },
+    "en-US": {}
+  },
+  "auditions": {
+    "curiousFriend": "ولك أبو علي، كل يوم أشوفك تشرب قهوة بنفس المكان؟",
+    "abuAli": "أكو هواية، بس هاي القهوة كل ما أشرب بيها، تقرّبني من المكافأة!",
+    "cafeWorker": "تفضل أبو علي، قهوتك جاهزة.",
+    "narrator": "وفا، خلي زبونك يرجعلك."
+  },
+  "generationBudget": {
+    "auditionRequests": 4,
+    "fullRequestsPerLocale": 1
+  }
+}

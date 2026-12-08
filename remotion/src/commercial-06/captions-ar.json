@@ -1,0 +1,218 @@
+[
+  {
+    "text": "هذا بيته...",
+    "startMs": 0,
+    "endMs": 987,
+    "timestampMs": null,
+    "confidence": null,
+    "scene": "daily-route"
+  },
+  {
+    "text": "وهذا دوامه.",
+    "startMs": 1120,
+    "endMs": 2320,
+    "timestampMs": null,
+    "confidence": null,
+    "scene": "daily-route"
+  },
+  {
+    "text": "وهاي مغسلتك،",
+    "startMs": 2440,
+    "endMs": 3600,
+    "timestampMs": null,
+    "confidence": null,
+    "scene": "daily-route"
+  },
+  {
+    "text": "بنص الطريق بينهم.",
+    "startMs": 3720,
+    "endMs": 5080,
+    "timestampMs": null,
+    "confidence": null,
+    "scene": "daily-route"
+  },
+  {
+    "text": "كل يوم يمر من يمك",
+    "startMs": 5280,
+    "endMs": 6800,
+    "timestampMs": null,
+    "confidence": null,
+    "scene": "missed-passes"
+  },
+  {
+    "text": "رايح وراجع.",
+    "startMs": 6880,
+    "endMs": 7920,
+    "timestampMs": null,
+    "confidence": null,
+    "scene": "missed-passes"
+  },
+  {
+    "text": "وبحساب توضيحي،",
+    "startMs": 7960,
+    "endMs": 9200,
+    "timestampMs": null,
+    "confidence": null,
+    "scene": "missed-passes"
+  },
+  {
+    "text": "ممكن يمر من قدامك",
+    "startMs": 9240,
+    "endMs": 10560,
+    "timestampMs": null,
+    "confidence": null,
+    "scene": "missed-passes"
+  },
+  {
+    "text": "أربعين مرة بالشهر.",
+    "startMs": 10760,
+    "endMs": 12160,
+    "timestampMs": null,
+    "confidence": null,
+    "scene": "missed-passes"
+  },
+  {
+    "text": "بس من يحتاج يغسل سيارته،",
+    "startMs": 12240,
+    "endMs": 14000,
+    "timestampMs": null,
+    "confidence": null,
+    "scene": "missed-passes"
+  },
+  {
+    "text": "مو شرط يختارك.",
+    "startMs": 14080,
+    "endMs": 15240,
+    "timestampMs": null,
+    "confidence": null,
+    "scene": "missed-passes"
+  },
+  {
+    "text": "لحد ما بيوم وقف عندك.",
+    "startMs": 15440,
+    "endMs": 17680,
+    "timestampMs": null,
+    "confidence": null,
+    "scene": "first-wash-and-join"
+  },
+  {
+    "text": "غسل سيارته،",
+    "startMs": 17760,
+    "endMs": 18880,
+    "timestampMs": null,
+    "confidence": null,
+    "scene": "first-wash-and-join"
+  },
+  {
+    "text": "ومسح رمز الانضمام مال وفا.",
+    "startMs": 19000,
+    "endMs": 20880,
+    "timestampMs": null,
+    "confidence": null,
+    "scene": "first-wash-and-join"
+  },
+  {
+    "text": "وصار كرت الولاء بتلفونه،",
+    "startMs": 21000,
+    "endMs": 22720,
+    "timestampMs": null,
+    "confidence": null,
+    "scene": "first-wash-and-join"
+  },
+  {
+    "text": "بدون ما ينزل تطبيق.",
+    "startMs": 22840,
+    "endMs": 24320,
+    "timestampMs": null,
+    "confidence": null,
+    "scene": "first-wash-and-join"
+  },
+  {
+    "text": "كل غسلة مؤهلة بختم،",
+    "startMs": 24400,
+    "endMs": 26320,
+    "timestampMs": null,
+    "confidence": null,
+    "scene": "digital-card"
+  },
+  {
+    "text": "وكل ختم يقربه للمكافأة.",
+    "startMs": 26400,
+    "endMs": 28400,
+    "timestampMs": null,
+    "confidence": null,
+    "scene": "digital-card"
+  },
+  {
+    "text": "بالمرة الجاية من يمر من يمك،",
+    "startMs": 28720,
+    "endMs": 30640,
+    "timestampMs": null,
+    "confidence": null,
+    "scene": "return-journey"
+  },
+  {
+    "text": "يقدر يفتح كرت الولاء بنفسه...",
+    "startMs": 30680,
+    "endMs": 32720,
+    "timestampMs": null,
+    "confidence": null,
+    "scene": "return-journey"
+  },
+  {
+    "text": "ويصير عنده سبب حتى يوقف.",
+    "startMs": 32800,
+    "endMs": 34880,
+    "timestampMs": null,
+    "confidence": null,
+    "scene": "return-journey"
+  },
+  {
+    "text": "هسه فكر بيها:",
+    "startMs": 34920,
+    "endMs": 36160,
+    "timestampMs": null,
+    "confidence": null,
+    "scene": "owner-question"
+  },
+  {
+    "text": "شكد سيارة تمر من يم مغسلتك؟",
+    "startMs": 36240,
+    "endMs": 38400,
+    "timestampMs": null,
+    "confidence": null,
+    "scene": "owner-question"
+  },
+  {
+    "text": "وشكد واحد عنده سبب يرجعلك؟",
+    "startMs": 38520,
+    "endMs": 40960,
+    "timestampMs": null,
+    "confidence": null,
+    "scene": "owner-question"
+  },
+  {
+    "text": "وفا...",
+    "startMs": 41080,
+    "endMs": 41680,
+    "timestampMs": null,
+    "confidence": null,
+    "scene": "wafa-signature"
+  },
+  {
+    "text": "مو بس يمر من يمك،",
+    "startMs": 41720,
+    "endMs": 43200,
+    "timestampMs": null,
+    "confidence": null,
+    "scene": "wafa-signature"
+  },
+  {
+    "text": "خلي يرجعلك.",
+    "startMs": 43280,
+    "endMs": 44400,
+    "timestampMs": null,
+    "confidence": null,
+    "scene": "wafa-signature"
+  }
+]

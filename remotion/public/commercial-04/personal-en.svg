@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="500" viewBox="0 0 840 500">
+  <rect width="840" height="500" rx="36" fill="#131313"/><text x="788" y="76" text-anchor="end" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#f2f2f2">Your personal customer QR</text>
+  <rect x="38" y="104" width="296" height="296" rx="18" fill="#fffdfa"/>
+  <g fill="#131313"><path d="M56 122h84v84H56zM70 136v56h56v-56zM84 150h28v28H84zM232 122h84v84h-84zM246 136v56h56v-56zM260 150h28v28h-28zM56 294h84v84H56zM70 308v56h56v-56zM84 322h28v28H84z"/><path d="M158 122h28v28h-28zM186 164h28v28h-28zM158 206h28v28h-28zM186 248h28v28h-28zM158 290h28v28h-28zM186 332h28v28h-28zM238 238h28v28h-28zM280 252h28v28h-28zM238 294h28v28h-28zM280 336h28v28h-28z"/></g>
+  <text x="788" y="190" text-anchor="end" font-family="Arial,sans-serif" font-size="28" fill="#dad9d4">Show it to staff for your stamp</text>
+  <rect x="520" y="232" width="268" height="72" rx="36" fill="#e63d3a"/><text x="654" y="280" text-anchor="middle" font-family="Arial,sans-serif" font-size="31" font-weight="800" letter-spacing="3" fill="#131313">DEMO</text>
+  <text x="788" y="360" text-anchor="end" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#9d9c98">PERSONAL CUSTOMER CODE</text>
+</svg>

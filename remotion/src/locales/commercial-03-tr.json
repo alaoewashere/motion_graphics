@@ -1,0 +1,31 @@
+{
+  "locale": "tr-TR",
+  "title": "Tesadüfi bir ziyaretten sadık bir müşteriye",
+  "campaign": "Commercial #03",
+  "voiceover": [
+    "Her iki haftada bir tıraş olan bir müşteri düşün.",
+    "Ama sürekli gittiği bir berber yok.",
+    "Bazen en yakındakine, bazen müsait olana, bazen de karşısına ilk çıkana gidiyor.",
+    "Ta ki bir gün Wafa kullanan bir berbere gidene kadar.",
+    "Çıkmadan önce berber ona, bu QR kodu okutmasını söylüyor.",
+    "Birkaç saniye içinde sadakat kartı telefonunun dijital cüzdanında.",
+    "İlk tıraş, ilk damga.",
+    "Her damga onu ödülüne biraz daha yaklaştırıyor.",
+    "İki hafta sonra yeniden tıraş olması gerekiyor.",
+    "Her zamanki gibi herhangi bir berbere gidecekken sadakat kartını hatırlıyor.",
+    "Başka bir yerde sıfırdan başlamak yerine neden damgalarını tamamlamasın?",
+    "Ve aynı berbere geri dönüyor.",
+    "Her ziyarette, tekrar gelmek için bir nedeni daha oluyor.",
+    "Peki ya berber?",
+    "Damga sayısını belirliyor, ödülünü seçiyor ve uygun her ziyarette müşterisine bir damga ekliyor.",
+    "İşte bu kadar basit.",
+    "Şimdi kendine sor...",
+    "Müşterin bir sonraki tıraşında seni mi tercih edecek, yoksa en yakın berberi mi?",
+    "Wafa. Sadece bir ziyaret değil, sadakatin başlangıcı.",
+    "Müşterilerine geri dönmeleri için bir neden ver."
+  ],
+  "tagline": "Wafa. Sadece bir ziyaret değil, sadakatin başlangıcı.",
+  "callToAction": "Müşterilerine geri dönmeleri için bir neden ver.",
+  "voiceoverAsset": "audio/tr/commercial-03-voiceover.mp3",
+  "status": "Turkish voiceover supplied, localized video rendered and reviewed."
+}

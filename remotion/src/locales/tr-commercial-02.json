@@ -1,0 +1,15 @@
+{
+  "title": "Wafa — Müşterini tanı",
+  "voiceover": "Bu koltuğa bu ay 200 müşteri oturdu. Ama berber, bunlardan sadece 10'unu tanıyor. Peki ya diğerleri? Tıraş oldular, ödemelerini yaptılar ve gittiler. Ta ki berber, aynanın yanına Wafa'nın QR kodunu koyana kadar. Artık müşteriler QR kodu okutup berberin sadakat kartını telefonlarının dijital cüzdanına ekliyor. Her tıraşta bir damga kazanıyor, her damgayla ödüllerine biraz daha yaklaşıyorlar. İki hafta sonra... Müşterilerden biri berberin önünden geçiyor. Sadakat kartını hatırlıyor ve ücretsiz tıraşına kaç damga kaldığını kontrol ediyor. Ve tekrar aynı berbere giriyor. Ama bir dakika... Wafa sadece dijital bir sadakat kartı değil. Artık berber müşterilerini daha yakından tanıyor. Kim olduklarını, kaç kez geldiklerini ve en son ne zaman uğradıklarını biliyor. Şimdi kendine sor... Bu ay koltuğuna oturan 200 müşteriden kaçını gerçekten tanıyorsun? Wafa. Müşterini tanı, yeniden gelmesini sağla.",
+  "captions": "caption-timing-02-tr.json",
+  "visualLabels": {
+    "illustration": "Temsili sahne",
+    "demoData": "Demo veriler",
+    "barberShop": "Berber",
+    "loyaltyCard": "Sadakat kartı",
+    "customers": "Müşteriler",
+    "recordedVisits": "Kaydedilen ziyaretler",
+    "lastRecordedVisit": "Son kaydedilen ziyaret",
+    "wallet": "Dijital cüzdan"
+  }
+}

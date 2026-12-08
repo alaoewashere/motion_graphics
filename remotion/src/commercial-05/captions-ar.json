@@ -1,0 +1,142 @@
+[
+  {
+    "text": "شوف هذا الزبون...",
+    "startMs": 0,
+    "endMs": 1360,
+    "timestampMs": 680,
+    "confidence": null
+  },
+  {
+    "text": "كان راح يدخل للمحل اللي يمك.",
+    "startMs": 1395,
+    "endMs": 3440,
+    "timestampMs": 2418,
+    "confidence": null
+  },
+  {
+    "text": "بس تذكّر إن عنده كرت ولاء بمحفظة تلفونه،",
+    "startMs": 3475,
+    "endMs": 7040,
+    "timestampMs": 5258,
+    "confidence": null
+  },
+  {
+    "text": "وباقيله ختمين على مكافأته.",
+    "startMs": 7075,
+    "endMs": 9280,
+    "timestampMs": 8178,
+    "confidence": null
+  },
+  {
+    "text": "غيّر طريقه... ورجعلك.",
+    "startMs": 9315,
+    "endMs": 11360,
+    "timestampMs": 10338,
+    "confidence": null
+  },
+  {
+    "text": "ليش؟",
+    "startMs": 11395,
+    "endMs": 12050,
+    "timestampMs": 11723,
+    "confidence": null
+  },
+  {
+    "text": "لأنك خليت عنده سبب يرجع.",
+    "startMs": 12195,
+    "endMs": 14290,
+    "timestampMs": 13243,
+    "confidence": null
+  },
+  {
+    "text": "كل اللي يحتاجه، يمسح الـ QR",
+    "startMs": 14435,
+    "endMs": 16640,
+    "timestampMs": 15538,
+    "confidence": null
+  },
+  {
+    "text": "الموجود بمحلك.",
+    "startMs": 16675,
+    "endMs": 18000,
+    "timestampMs": 17338,
+    "confidence": null
+  },
+  {
+    "text": "ويصير عنده كرت ولاء بتلفونه،",
+    "startMs": 18035,
+    "endMs": 20160,
+    "timestampMs": 19098,
+    "confidence": null
+  },
+  {
+    "text": "بدون ما ينزّل أي تطبيق.",
+    "startMs": 20195,
+    "endMs": 22050,
+    "timestampMs": 21123,
+    "confidence": null
+  },
+  {
+    "text": "كل زيارة بختم،",
+    "startMs": 22195,
+    "endMs": 23600,
+    "timestampMs": 22898,
+    "confidence": null
+  },
+  {
+    "text": "وكل ختم يقربه أكثر لمكافأته.",
+    "startMs": 23635,
+    "endMs": 26600,
+    "timestampMs": 25118,
+    "confidence": null
+  },
+  {
+    "text": "وحتى لو غاب عنك أسبوع،",
+    "startMs": 26635,
+    "endMs": 28440,
+    "timestampMs": 27538,
+    "confidence": null
+  },
+  {
+    "text": "أسبوعين، أو شهر...",
+    "startMs": 28475,
+    "endMs": 30320,
+    "timestampMs": 29398,
+    "confidence": null
+  },
+  {
+    "text": "كرت الولاء يبقى بمحفظة تلفونه،",
+    "startMs": 30355,
+    "endMs": 32720,
+    "timestampMs": 31538,
+    "confidence": null
+  },
+  {
+    "text": "ما دام فعّال وما حذفه.",
+    "startMs": 32755,
+    "endMs": 34800,
+    "timestampMs": 33778,
+    "confidence": null
+  },
+  {
+    "text": "الزيارة الأولى ممكن تكون صدفة...",
+    "startMs": 34835,
+    "endMs": 37280,
+    "timestampMs": 36058,
+    "confidence": null
+  },
+  {
+    "text": "بس خلي الزيارة الثانية تكون اختيار.",
+    "startMs": 37315,
+    "endMs": 40040,
+    "timestampMs": 38678,
+    "confidence": null
+  },
+  {
+    "text": "وفا، خلي زبونك يرجعلك.",
+    "startMs": 40075,
+    "endMs": 42610,
+    "timestampMs": 41343,
+    "confidence": null
+  }
+]

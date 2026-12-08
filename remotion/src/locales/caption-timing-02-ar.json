@@ -1,0 +1,303 @@
+[
+  {
+    "text": "هالكرسي جلس عليه",
+    "startMs": 0,
+    "endMs": 930,
+    "timestampMs": 465,
+    "confidence": null
+  },
+  {
+    "text": "ميتين زبون",
+    "startMs": 930,
+    "endMs": 1880,
+    "timestampMs": 1405,
+    "confidence": null
+  },
+  {
+    "text": "هالشهر",
+    "startMs": 1880,
+    "endMs": 2930,
+    "timestampMs": 2405,
+    "confidence": null
+  },
+  {
+    "text": "بس صاحب الصالون",
+    "startMs": 3640,
+    "endMs": 4590,
+    "timestampMs": 4115,
+    "confidence": null
+  },
+  {
+    "text": "ما يعرف منهم",
+    "startMs": 4590,
+    "endMs": 5300,
+    "timestampMs": 4945,
+    "confidence": null
+  },
+  {
+    "text": "غير عشرة",
+    "startMs": 5300,
+    "endMs": 6040,
+    "timestampMs": 5670,
+    "confidence": null
+  },
+  {
+    "text": "والباقين؟",
+    "startMs": 6377,
+    "endMs": 7380,
+    "timestampMs": 6878,
+    "confidence": null
+  },
+  {
+    "text": "حلقوا، حاسبوا",
+    "startMs": 7717,
+    "endMs": 8560,
+    "timestampMs": 8138,
+    "confidence": null
+  },
+  {
+    "text": "ومشوا",
+    "startMs": 8560,
+    "endMs": 9388,
+    "timestampMs": 8974,
+    "confidence": null
+  },
+  {
+    "text": "لحد ما حط QR",
+    "startMs": 9742,
+    "endMs": 10600,
+    "timestampMs": 10171,
+    "confidence": null
+  },
+  {
+    "text": "مال وفا",
+    "startMs": 10600,
+    "endMs": 11300,
+    "timestampMs": 10950,
+    "confidence": null
+  },
+  {
+    "text": "يم المراية",
+    "startMs": 11300,
+    "endMs": 12243,
+    "timestampMs": 11771,
+    "confidence": null
+  },
+  {
+    "text": "كل زبون يمسحه",
+    "startMs": 12720,
+    "endMs": 13600,
+    "timestampMs": 13160,
+    "confidence": null
+  },
+  {
+    "text": "ويضيف كرت الولاء",
+    "startMs": 13600,
+    "endMs": 14600,
+    "timestampMs": 14100,
+    "confidence": null
+  },
+  {
+    "text": "مال الصالون",
+    "startMs": 14600,
+    "endMs": 15450,
+    "timestampMs": 15025,
+    "confidence": null
+  },
+  {
+    "text": "لمحفظة تلفونه",
+    "startMs": 15450,
+    "endMs": 16787,
+    "timestampMs": 16118,
+    "confidence": null
+  },
+  {
+    "text": "كل حلاقة بختم",
+    "startMs": 17220,
+    "endMs": 18224,
+    "timestampMs": 17722,
+    "confidence": null
+  },
+  {
+    "text": "وكل ختم يقربه",
+    "startMs": 18526,
+    "endMs": 19607,
+    "timestampMs": 19066,
+    "confidence": null
+  },
+  {
+    "text": "أكثر للمكافأة",
+    "startMs": 19879,
+    "endMs": 21472,
+    "timestampMs": 20675,
+    "confidence": null
+  },
+  {
+    "text": "بعد أسبوعين",
+    "startMs": 21829,
+    "endMs": 22666,
+    "timestampMs": 22247,
+    "confidence": null
+  },
+  {
+    "text": "واحد من الزباين مر",
+    "startMs": 22869,
+    "endMs": 23900,
+    "timestampMs": 23384,
+    "confidence": null
+  },
+  {
+    "text": "من يم الصالون",
+    "startMs": 23900,
+    "endMs": 24979,
+    "timestampMs": 24439,
+    "confidence": null
+  },
+  {
+    "text": "تذكّر كرت الولاء",
+    "startMs": 25419,
+    "endMs": 26500,
+    "timestampMs": 25959,
+    "confidence": null
+  },
+  {
+    "text": "مالته وشاف شكد باقي له",
+    "startMs": 27175,
+    "endMs": 28400,
+    "timestampMs": 27787,
+    "confidence": null
+  },
+  {
+    "text": "حتى يحصل على",
+    "startMs": 28400,
+    "endMs": 29200,
+    "timestampMs": 28800,
+    "confidence": null
+  },
+  {
+    "text": "حلاقته المجانية",
+    "startMs": 29200,
+    "endMs": 30083,
+    "timestampMs": 29641,
+    "confidence": null
+  },
+  {
+    "text": "ورجع للصالون",
+    "startMs": 30387,
+    "endMs": 31200,
+    "timestampMs": 30793,
+    "confidence": null
+  },
+  {
+    "text": "بس لحظة...",
+    "startMs": 31350,
+    "endMs": 32245,
+    "timestampMs": 31797,
+    "confidence": null
+  },
+  {
+    "text": "وفا مو مجرد",
+    "startMs": 32245,
+    "endMs": 33200,
+    "timestampMs": 32722,
+    "confidence": null
+  },
+  {
+    "text": "كرت ولاء رقمي",
+    "startMs": 33200,
+    "endMs": 34390,
+    "timestampMs": 33795,
+    "confidence": null
+  },
+  {
+    "text": "هسه صاحب الصالون",
+    "startMs": 34390,
+    "endMs": 35450,
+    "timestampMs": 34920,
+    "confidence": null
+  },
+  {
+    "text": "صار يعرف زباينه",
+    "startMs": 35450,
+    "endMs": 36860,
+    "timestampMs": 36155,
+    "confidence": null
+  },
+  {
+    "text": "منو هم؟",
+    "startMs": 36860,
+    "endMs": 37610,
+    "timestampMs": 37235,
+    "confidence": null
+  },
+  {
+    "text": "شكد مرة إجوا؟",
+    "startMs": 37610,
+    "endMs": 38755,
+    "timestampMs": 38182,
+    "confidence": null
+  },
+  {
+    "text": "ومتى كانت آخر زيارة؟",
+    "startMs": 38755,
+    "endMs": 40873,
+    "timestampMs": 39814,
+    "confidence": null
+  },
+  {
+    "text": "وهسه اسأل نفسك...",
+    "startMs": 40873,
+    "endMs": 41985,
+    "timestampMs": 41429,
+    "confidence": null
+  },
+  {
+    "text": "الميتين زبون",
+    "startMs": 42355,
+    "endMs": 43100,
+    "timestampMs": 42727,
+    "confidence": null
+  },
+  {
+    "text": "اللي حلقوا عندك",
+    "startMs": 43100,
+    "endMs": 44000,
+    "timestampMs": 43550,
+    "confidence": null
+  },
+  {
+    "text": "هالشهر",
+    "startMs": 44000,
+    "endMs": 44950,
+    "timestampMs": 44475,
+    "confidence": null
+  },
+  {
+    "text": "شكد واحد تعرف منهم؟",
+    "startMs": 44950,
+    "endMs": 46070,
+    "timestampMs": 45510,
+    "confidence": null
+  },
+  {
+    "text": "وفا",
+    "startMs": 46456,
+    "endMs": 47200,
+    "timestampMs": 46828,
+    "confidence": null
+  },
+  {
+    "text": "اعرف زبونك",
+    "startMs": 47200,
+    "endMs": 48016,
+    "timestampMs": 47608,
+    "confidence": null
+  },
+  {
+    "text": "وخليه يرجعلك",
+    "startMs": 48016,
+    "endMs": 49275,
+    "timestampMs": 48645,
+    "confidence": null
+  }
+]

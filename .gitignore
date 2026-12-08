@@ -1,0 +1,15 @@
+# Local credentials and machine-specific configuration
+**/.env
+**/.env.*
+!**/.env.example
+
+# Reproducible dependencies and local Git metadata
+**/node_modules/
+**/.git/
+
+# Operating-system and rebuildable caches
+**/.DS_Store
+**/.cache/
+**/dist/
+**/build/
+**/.next/

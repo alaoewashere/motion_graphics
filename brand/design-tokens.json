@@ -1,0 +1,60 @@
+{
+  "brand": {
+    "name": "Wafa",
+    "wordmark": "wafa.",
+    "markets": ["Iraq", "Türkiye", "additional markets by localization"],
+    "locales": {
+      "ar-IQ": { "language": "Arabic", "direction": "rtl", "fontFamily": "Noto Sans Arabic" },
+      "tr-TR": { "language": "Turkish", "direction": "ltr", "fontFamily": "Noto Sans Arabic" }
+    },
+    "positioning": "A simple digital loyalty card that helps local businesses encourage repeat visits.",
+    "audiencePriority": ["business owners and managers", "their customers"],
+    "personality": ["friendly", "confident", "practical", "playful"]
+  },
+  "color": {
+    "charcoal": "#131313",
+    "red": "#E63D3A",
+    "mediumGray": "#9D9C98",
+    "warmGray": "#DAD9D4",
+    "lightGray": "#F2F2F2",
+    "white": "#FFFFFF",
+    "border": "#E2E1DE",
+    "secondaryText": "#55544F"
+  },
+  "typography": {
+    "family": "Noto Sans Arabic",
+    "fontFiles": [
+      "fonts/NotoSansArabic-Variable-arabic.woff2",
+      "fonts/NotoSansArabic-Variable-latin.woff2",
+      "fonts/NotoSansArabic-Variable-latin-ext.woff2",
+      "fonts/NotoSansArabic-Variable-symbols.woff2"
+    ],
+    "weights": { "regular": 400, "medium": 500, "semibold": 650, "bold": 700, "display": 750 },
+    "reel1080x1920": { "headline": 104, "section": 64, "body": 44, "caption": 32, "label": 28 },
+    "portrait1080x1350": { "headline": 80, "section": 56, "body": 36, "caption": 28, "label": 24 },
+    "square1080": { "headline": 80, "section": 56, "body": 36, "caption": 28, "label": 24 }
+  },
+  "layout": {
+    "reel": { "width": 1080, "height": 1920, "fps": 30, "durationSeconds": 15, "safeLeftRight": 96, "safeTop": 140, "safeBottom": 300 },
+    "portraitPost": { "width": 1080, "height": 1350, "safeMargin": 64 },
+    "squarePost": { "width": 1080, "height": 1080, "safeMargin": 64 }
+  },
+  "spacing": { "xs": 8, "sm": 16, "md": 24, "lg": 40, "xl": 64, "2xl": 96 },
+  "radius": { "control": 16, "card": 28, "pill": 999 },
+  "motion": { "fps": 30, "titleEnterFrames": 12, "scenePlanSeconds": [3, 7, 5], "style": "calm cuts and subtle opacity/translate; no bounce by default" },
+  "content": {
+    "channels": { "reels": "Remotion", "social": "Canva" },
+    "starterIndustries": ["cafe", "flower-shop"],
+    "contact": {
+      "platform": "Instagram",
+      "handle": "@getwafa",
+      "action": "direct-message",
+      "cta": {
+        "ar-IQ": "راسل @getwafa على إنستغرام",
+        "tr-TR": "Instagram’da @getwafa’ya yazın"
+      }
+    },
+    "photoDirection": "real local businesses, natural shop light, candid interaction, clean framing",
+    "coreColorRatio": { "neutral": 0.7, "charcoal": 0.2, "redAccentMax": 0.1 }
+  }
+}

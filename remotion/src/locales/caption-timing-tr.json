@@ -1,0 +1,359 @@
+[
+  {
+    "text": "Karşı karşıya",
+    "startMs": 0,
+    "endMs": 900,
+    "timestampMs": 450,
+    "confidence": null
+  },
+  {
+    "text": "iki berber.",
+    "startMs": 900,
+    "endMs": 1932,
+    "timestampMs": 1416,
+    "confidence": null
+  },
+  {
+    "text": "Aynı sokak,",
+    "startMs": 2476,
+    "endMs": 3292,
+    "timestampMs": 2884,
+    "confidence": null
+  },
+  {
+    "text": "aynı tıraş,",
+    "startMs": 3503,
+    "endMs": 4336,
+    "timestampMs": 3920,
+    "confidence": null
+  },
+  {
+    "text": "aynı fiyat.",
+    "startMs": 4611,
+    "endMs": 5290,
+    "timestampMs": 4950,
+    "confidence": null
+  },
+  {
+    "text": "İlkinde müşteri",
+    "startMs": 5756,
+    "endMs": 6500,
+    "timestampMs": 6128,
+    "confidence": null
+  },
+  {
+    "text": "tıraşını oluyor,",
+    "startMs": 6500,
+    "endMs": 7400,
+    "timestampMs": 6950,
+    "confidence": null
+  },
+  {
+    "text": "parasını ödüyor",
+    "startMs": 7400,
+    "endMs": 8280,
+    "timestampMs": 7840,
+    "confidence": null
+  },
+  {
+    "text": "ve çıkıyor.",
+    "startMs": 8280,
+    "endMs": 9207,
+    "timestampMs": 8744,
+    "confidence": null
+  },
+  {
+    "text": "İkincisinde ise",
+    "startMs": 9676,
+    "endMs": 10450,
+    "timestampMs": 10063,
+    "confidence": null
+  },
+  {
+    "text": "müşteri çıkmadan önce",
+    "startMs": 10450,
+    "endMs": 11300,
+    "timestampMs": 10875,
+    "confidence": null
+  },
+  {
+    "text": "QR kodu okutuyor",
+    "startMs": 11300,
+    "endMs": 13285,
+    "timestampMs": 12292,
+    "confidence": null
+  },
+  {
+    "text": "ve berberin sadakat kartını",
+    "startMs": 13502,
+    "endMs": 14550,
+    "timestampMs": 14026,
+    "confidence": null
+  },
+  {
+    "text": "telefonunun dijital cüzdanına",
+    "startMs": 14550,
+    "endMs": 15850,
+    "timestampMs": 15200,
+    "confidence": null
+  },
+  {
+    "text": "ekliyor.",
+    "startMs": 15850,
+    "endMs": 17193,
+    "timestampMs": 16522,
+    "confidence": null
+  },
+  {
+    "text": "Her tıraşında",
+    "startMs": 17609,
+    "endMs": 18400,
+    "timestampMs": 18004,
+    "confidence": null
+  },
+  {
+    "text": "bir damga kazanıyor.",
+    "startMs": 18400,
+    "endMs": 19416,
+    "timestampMs": 18908,
+    "confidence": null
+  },
+  {
+    "text": "Gerekli damga sayısına",
+    "startMs": 19705,
+    "endMs": 20650,
+    "timestampMs": 20178,
+    "confidence": null
+  },
+  {
+    "text": "ulaştığında ise",
+    "startMs": 20650,
+    "endMs": 21550,
+    "timestampMs": 21100,
+    "confidence": null
+  },
+  {
+    "text": "ödülünü alıyor.",
+    "startMs": 21550,
+    "endMs": 22639,
+    "timestampMs": 22094,
+    "confidence": null
+  },
+  {
+    "text": "İki hafta sonra...",
+    "startMs": 23129,
+    "endMs": 24205,
+    "timestampMs": 23667,
+    "confidence": null
+  },
+  {
+    "text": "Her iki berberi de",
+    "startMs": 24569,
+    "endMs": 25500,
+    "timestampMs": 25034,
+    "confidence": null
+  },
+  {
+    "text": "daha önce denemiş",
+    "startMs": 25500,
+    "endMs": 26300,
+    "timestampMs": 25900,
+    "confidence": null
+  },
+  {
+    "text": "bir müşterinin saçları uzuyor",
+    "startMs": 26300,
+    "endMs": 27350,
+    "timestampMs": 26825,
+    "confidence": null
+  },
+  {
+    "text": "ve yine aynı sokaktan geçiyor.",
+    "startMs": 27350,
+    "endMs": 28172,
+    "timestampMs": 27761,
+    "confidence": null
+  },
+  {
+    "text": "İlk berberin kapısı açık.",
+    "startMs": 28377,
+    "endMs": 30305,
+    "timestampMs": 29341,
+    "confidence": null
+  },
+  {
+    "text": "Ama müşterinin onu tekrar",
+    "startMs": 30685,
+    "endMs": 32130,
+    "timestampMs": 31408,
+    "confidence": null
+  },
+  {
+    "text": "tercih etmesi için",
+    "startMs": 32428,
+    "endMs": 33350,
+    "timestampMs": 32889,
+    "confidence": null
+  },
+  {
+    "text": "özel bir sebep yok.",
+    "startMs": 33350,
+    "endMs": 35983,
+    "timestampMs": 34666,
+    "confidence": null
+  },
+  {
+    "text": "İkinci berberde ise",
+    "startMs": 36395,
+    "endMs": 37300,
+    "timestampMs": 36848,
+    "confidence": null
+  },
+  {
+    "text": "müşterinin bir sadakat kartı var.",
+    "startMs": 37300,
+    "endMs": 39451,
+    "timestampMs": 38376,
+    "confidence": null
+  },
+  {
+    "text": "Birkaç damga daha kazanırsa",
+    "startMs": 39745,
+    "endMs": 41150,
+    "timestampMs": 40448,
+    "confidence": null
+  },
+  {
+    "text": "ücretsiz tıraş olacak.",
+    "startMs": 41150,
+    "endMs": 42649,
+    "timestampMs": 41900,
+    "confidence": null
+  },
+  {
+    "text": "Sence hangisine girer?",
+    "startMs": 43036,
+    "endMs": 44266,
+    "timestampMs": 43651,
+    "confidence": null
+  },
+  {
+    "text": "Altı ay sonra...",
+    "startMs": 44775,
+    "endMs": 46118,
+    "timestampMs": 45446,
+    "confidence": null
+  },
+  {
+    "text": "İlk berber hâlâ",
+    "startMs": 46118,
+    "endMs": 47100,
+    "timestampMs": 46609,
+    "confidence": null
+  },
+  {
+    "text": "müşterilerinin tesadüfen",
+    "startMs": 47100,
+    "endMs": 48300,
+    "timestampMs": 47700,
+    "confidence": null
+  },
+  {
+    "text": "gelmesini bekliyor.",
+    "startMs": 48300,
+    "endMs": 49764,
+    "timestampMs": 49032,
+    "confidence": null
+  },
+  {
+    "text": "İkinci berberin müşterilerinin",
+    "startMs": 50111,
+    "endMs": 51300,
+    "timestampMs": 50706,
+    "confidence": null
+  },
+  {
+    "text": "ise tekrar gelmek",
+    "startMs": 51300,
+    "endMs": 52500,
+    "timestampMs": 51900,
+    "confidence": null
+  },
+  {
+    "text": "için bir sebebi var.",
+    "startMs": 52500,
+    "endMs": 53846,
+    "timestampMs": 53173,
+    "confidence": null
+  },
+  {
+    "text": "Tıraştan tıraşa,",
+    "startMs": 54236,
+    "endMs": 55500,
+    "timestampMs": 54868,
+    "confidence": null
+  },
+  {
+    "text": "ziyaretten ziyarete.",
+    "startMs": 55500,
+    "endMs": 56875,
+    "timestampMs": 56188,
+    "confidence": null
+  },
+  {
+    "text": "Üstelik kâğıt kart yok,",
+    "startMs": 57230,
+    "endMs": 58506,
+    "timestampMs": 57868,
+    "confidence": null
+  },
+  {
+    "text": "uygulama indirme",
+    "startMs": 58751,
+    "endMs": 59550,
+    "timestampMs": 59150,
+    "confidence": null
+  },
+  {
+    "text": "zorunluluğu yok.",
+    "startMs": 59550,
+    "endMs": 60500,
+    "timestampMs": 60025,
+    "confidence": null
+  },
+  {
+    "text": "Şimdi kendine sor...",
+    "startMs": 60875,
+    "endMs": 61927,
+    "timestampMs": 61401,
+    "confidence": null
+  },
+  {
+    "text": "Senin berberin hangisi?",
+    "startMs": 62378,
+    "endMs": 63692,
+    "timestampMs": 63035,
+    "confidence": null
+  },
+  {
+    "text": "Wafa,",
+    "startMs": 64065,
+    "endMs": 64750,
+    "timestampMs": 64408,
+    "confidence": null
+  },
+  {
+    "text": "Müşterilerin sana",
+    "startMs": 64750,
+    "endMs": 65600,
+    "timestampMs": 65175,
+    "confidence": null
+  },
+  {
+    "text": "geri dönsün.",
+    "startMs": 65600,
+    "endMs": 66606,
+    "timestampMs": 66103,
+    "confidence": null
+  }
+]
